@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
+
+/* ================== GLOBAL ================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #547792;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  font-family: 'Patrick Hand', cursive;
+}
+
+/* ================== HEADING ================== */
+h1 {
+  color: #050b1e;
+  margin-bottom: 15px;
+  font-size: 50px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+/* ================== IMAGE ================== */
+img {
+  display: block;
+  margin: 0 auto 25px auto;
+
+  width: 100%;
+  max-width: 600px;  
+  height: auto;
+
+  border: 3px solid rgba(255, 255, 255, 0.6);
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.35);
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 35px rgba(255, 255, 255, 0.6);
+}
+
+/* ================== BUTTON ================== */
+button {
+  display: block;
+  margin: 0 auto;
+
+  padding: 12px 35px;
+  font-size: 24px;
+
+  background-color: #050b1e;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+}
+
+button:hover {
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.7);
+  transform: scale(1.05);
+}
+
+/* ================== MOBILE FIX (≤ 608px) ================== */
+@media (max-width: 608px) {
+  h1 {
+    font-size: 36px;
+  }
+
+  img {
+    width: 100vw;       
+    max-width: 100vw;  
+    height: auto;
+    border-radius: 10px;
+  }
+
+  button {
+    padding: 10px 25px;
+    font-size: 20px;
+    border-radius: 15px;
+  }
+}
+
+/* ================== EXTRA SMALL DEVICES (≤ 400px) ================== */
+@media (max-width: 400px) {
+  h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  img {
+    width: 100vw;
+    max-width: 100vw;
+    border-radius: 8px;
+  }
+
+  button {
+    padding: 8px 20px;
+    font-size: 18px;
+    border-radius: 12px;
+  }
+}
